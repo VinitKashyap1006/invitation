@@ -1,0 +1,22 @@
+{
+  "name": "menka-sandeep-wedding",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "live": "node scripts/live.mjs"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "cloudflared": "^0.7.3",
+    "localtunnel": "^2.0.2",
+    "vite": "^6.0.0"
+  }
+}
